@@ -18,6 +18,7 @@ store = {
         organizerData,
       },
       Venues: [venuesData],
+      Events: [eventData]
     },
   },
   events: {

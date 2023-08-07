@@ -25,6 +25,9 @@ store = {
         eventData,
         Group: {
           groupData,
+          images: [
+          imageData
+          ]
         },
         Venue: {
           venueData,

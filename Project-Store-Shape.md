@@ -1,5 +1,3 @@
-Hey there, I know I just copy pasted this. I plan to edit this page as the specific needs of my store develop.
-
 ```js
 
 store = {
